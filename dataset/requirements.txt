@@ -1,6 +1,1 @@
-customtkinter
-pandas
-openpyxl
-scikit-learn
-joblib
-vaderSentiment
+Place your "Dataset.csv" file here in the dataset folder.
