@@ -1,0 +1,6 @@
+customtkinter
+pandas
+openpyxl
+scikit-learn
+joblib
+vaderSentiment
