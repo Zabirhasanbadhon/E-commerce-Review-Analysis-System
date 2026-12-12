@@ -1,6 +1,1 @@
-customtkinter
-pandas
-openpyxl
-scikit-learn
-joblib
-vaderSentiment
+When you will train models will come here named as "sentiment_pipeline.joblib"
